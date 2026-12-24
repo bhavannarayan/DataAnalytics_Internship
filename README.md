@@ -2,7 +2,7 @@
 # Data Cleaning and Preprocessing Task
 
 ## 📌 Objective:
-To clean and preprocess a raw dataset by handling missing values, duplicates, inconsistent formats, and incorrect data types using Python (Pandas) in Google Colab.
+To clean and preprocess a raw dataset by handling missing values, duplicates, inconsistent formats, and incorrect data types using Python (Pandas) in Google Colab
 
 ## 🛠️ Tools Used:
 - Google Colab
